@@ -1,0 +1,776 @@
+
+    
+    <!DOCTYPE html>
+    <html lang="pl">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Forum - Strona Główna</title>
+        <meta name="robots" content="index, follow">
+        <link rel="icon" href="https://bulgarianest.net/favicon.ico" type="image/x-icon">
+        <link rel="stylesheet" href="https://bulgarianest.net/css/styles.css">
+        <script>const BASE_URL = "https://bulgarianest.net";</script>
+        <script src="https://bulgarianest.net/js/search.js" defer></script>
+        <script src="https://bulgarianest.net/js/auth.js" defer></script>
+    </head>
+    <body>
+        <header class="site-header">
+            <div class="header-container">
+                <a href="https://bulgarianest.net/" class="logo">
+                    <svg class="icon" viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H6l-2 2V4h16v12z"/></svg> BulgariaPlot
+                </a>
+                
+                <div class="search-wrapper">
+                    <input type="text" id="searchInput" placeholder="Szukaj..." autocomplete="off" class="search-input">
+                    <button class="search-btn"><svg class="icon" viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg></button>
+                    <div id="searchResults" class="search-results"></div>
+                </div>
+
+                <nav class="header-nav">
+                    <a href="/" class="nav-btn"><svg class="icon" viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg> <span class="hidden-mobile">Główna</span></a>
+                    <button onclick="openLogin()" class="nav-btn"><svg class="icon" viewBox="0 0 24 24"><path d="M11 7L9.6 8.4l2.6 2.6H2v2h10.2l-2.6 2.6L11 17l5-5-5-5zm9 12h-8v2h8c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2h-8v2h8v14z"/></svg> <span class="hidden-mobile">Zaloguj</span></button>
+                    <button onclick="openRegister()" class="btn-primary"><svg class="icon" viewBox="0 0 24 24"><path d="M15 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm-9-2V7H4v3H1v2h3v3h2v-3h3v-2H6zm9 4c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Rejestracja</button>
+                </nav>
+            </div>
+            
+            <div class="hero-title-area">
+                <h1>Polskie Forum Dyskusyjne</h1>
+            </div>
+            
+        </header>
+
+        <div class="layout-container">
+            <main class="main-content">
+                
+    <h2 class="page-title">Ostatnie dyskusje</h2>
+    <div class="post-list">
+        
+        <div class="post-item">
+            <div class="post-item-top">
+                <img src="https://bulgarianest.net/ava/221836 (47).png" alt="Avatar" class="post-avatar">
+                <div>
+                    <div class="tags">
+                        <span class="tag">sprzedaż nieruchomości</span><span class="tag">rynek mieszkaniowy</span><span class="tag">doradztwo prawne</span><span class="tag">agencja nieruchomości</span>
+                    </div>
+                    <h3 class="post-title"><a href="https://bulgarianest.net/posts/gdzie-najlepiej-sprzedac-mieszkanie-szukam-sprawdzonej-metody.html">Gdzie najlepiej sprzedać mieszkanie? Szukam sprawdzonej metody!</a></h3>
+                </div>
+            </div>
+            
+            <p class="post-desc">Planuję sprzedaż mojego mieszkania i jestem nieco zagubiony co do najlepszej strategii. Czy polegając tylko na ogłoszeniach internetowych, osiągnę najlepszą cenę? Czy może lepiej skorzystać z usług agencji, ale która? Chciałbym poznać Wasze doświadczenia - czy naprawdę ma znaczenie, czy sprzedaż powinna odbyć się na konkretnym rynku, czy może wystarczy dobrze przygotowany materiał i lokalizacja? Jakie miejsca albo kanały komunikacji okazały się Wam najbardziej skuteczne w ostatnich latach?</p>
+            
+            <div class="post-divider"></div>
+            
+            <div class="post-meta">
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Panam_PL</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 08.02.2025 12:24</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 15 odpowiedzi</span>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <div class="post-item-top">
+                <img src="https://bulgarianest.net/ava/28566.jpg" alt="Avatar" class="post-avatar">
+                <div>
+                    <div class="tags">
+                        <span class="tag">nieruchomości komercyjne</span><span class="tag">inwestycje biurowe</span><span class="tag">analiza rynku</span><span class="tag">charakterystyka nieruchomości</span>
+                    </div>
+                    <h3 class="post-title"><a href="https://bulgarianest.net/posts/jak-najlepiej-przeprowadzic-pelna-charakterystyke-nieruchomosci-komercyjnej-przed-zakupem.html">Jak najlepiej przeprowadzić pełną charakterystykę nieruchomości komercyjnej przed zakupem?</a></h3>
+                </div>
+            </div>
+            
+            <p class="post-desc">Planuję zakup powierzchni biurowej w centrum miasta i jestem nieco zagubiony w procesie weryfikacji. Poza standardowym oględzinami, co jeszcze powinienem sprawdzić? Czy wystarczy tylko analiza lokalizacji i czynszu? Chciałbym poznać Wasze doświadczenia, zwłaszcza w kwestii analizy potencjału najmu i ryzyka związanego z konkretnym segmentem rynku. Czy warto zlecić niezależną ekspertyzę energetyczną czy może bardziej kluczowa jest analiza przepływów klientów w okolicy? Będę bardzo wdzięczny za wszelkie porady ekspertów.</p>
+            
+            <div class="post-divider"></div>
+            
+            <div class="post-meta">
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Retro_Gamer</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 07.02.2025 09:16</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 16 odpowiedzi</span>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <div class="post-item-top">
+                <img src="https://bulgarianest.net/ava/27763.jpg" alt="Avatar" class="post-avatar">
+                <div>
+                    <div class="tags">
+                        <span class="tag">nieruchomości</span><span class="tag">zagranica</span><span class="tag">inwestycja</span><span class="tag">zakup mieszkania</span><span class="tag">porada</span>
+                    </div>
+                    <h3 class="post-title"><a href="https://bulgarianest.net/posts/jak-wybrac-kraj-do-zakupu-nieruchomosci-za-granica-potrzebuje-porady.html">Jak wybrać kraj do zakupu nieruchomości za granicą? Potrzebuję porady!</a></h3>
+                </div>
+            </div>
+            
+            <p class="post-desc">Planuję zakup mieszkania za granicą, ale jestem totalnie zagubiony w wyborze lokalizacji. Czy lepiej celować w Hiszpanię, Portugalię, czy może coś bardziej na wschodzie? Moim głównym celem jest zarówno inwestycja, jak i możliwość życia na emeryturze. Czy ktoś ma doświadczenia w porównaniu tych rynków? Interesuje mnie nie tylko cena, ale też stabilność prawna, podatki i jakość życia. Jakie są Wasze najlepsze rekomendacje dla początkujących kupujących?</p>
+            
+            <div class="post-divider"></div>
+            
+            <div class="post-meta">
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Adam_X</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 07.02.2025 05:18</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 10 odpowiedzi</span>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <div class="post-item-top">
+                <img src="https://bulgarianest.net/ava/221836 (5).png" alt="Avatar" class="post-avatar">
+                <div>
+                    <div class="tags">
+                        <span class="tag">świadectwo energetyczne</span><span class="tag">remont domu</span><span class="tag">efektywność energetyczna</span><span class="tag">audyt budowlany</span>
+                    </div>
+                    <h3 class="post-title"><a href="https://bulgarianest.net/posts/ktos-wie-jak-to-z-tym-swiadectwem-energetycznym-nie-chce-sie-w-tym-zgubic.html">Ktoś wie, jak to z tym świadectwem energetycznym? Nie chcę się w tym zgubić!</a></h3>
+                </div>
+            </div>
+            
+            <p class="post-desc">Planuję gruntowny remont starego domu i wiem, że obowiązkowe jest wykonanie świadectwa energetycznego. Ale mam mnóstwo pytań - czy to musi być robione przez uprawnionego audytora, czy wystarczy jakiś prosty pomiar? Poza tym, jakie są realne koszty tego badania i czy te pieniądze się zwrócą, jeśli planuję też poprawę izolacji? Bardzo proszę o jakieś sprawdzone porady i może jakieś rekomendacje firm, które nie zawyżają cen.</p>
+            
+            <div class="post-divider"></div>
+            
+            <div class="post-meta">
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Panam_PL</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 06.02.2025 19:02</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 10 odpowiedzi</span>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <div class="post-item-top">
+                <img src="https://bulgarianest.net/ava/221836 (1).png" alt="Avatar" class="post-avatar">
+                <div>
+                    <div class="tags">
+                        <span class="tag">inwestycje</span><span class="tag">nieruchomości</span><span class="tag">inflacja</span><span class="tag">bezpieczny kapitał</span><span class="tag">rynek nieruchomości</span>
+                    </div>
+                    <h3 class="post-title"><a href="https://bulgarianest.net/posts/pomocy-jakie-nieruchomosci-najlepiej-chronia-kapital-przed-wysoka-inflacja.html">Pomocy: Jakie nieruchomości najlepiej chronią kapitał przed wysoką inflacją?</a></h3>
+                </div>
+            </div>
+            
+            <p class="post-desc">Ostatnio bardzo dużo czytałem o ryzyku inflacji i zaczynam się martwić o swoje oszczędności. Planuję dużą inwestycję w nieruchomości i chciałbym, żeby ten kapitał był bezpieczny, a zarazem generował realny zysk, który przewyższy tempo wzrostu cen. Czy lepiej postawić na mieszkania na wynajem, czy może bardziej pomyśleć o magazynach czy biurach? Jakie są Wasze doświadczenia z inwestycjami w różnych segmentach rynku w obecnych warunkach makroekonomicznych? Doceniam każdą fachową radę.</p>
+            
+            <div class="post-divider"></div>
+            
+            <div class="post-meta">
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> CyfrowyGnom</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 05.02.2025 04:28</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 13 odpowiedzi</span>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <div class="post-item-top">
+                <img src="https://bulgarianest.net/ava/27106.jpg" alt="Avatar" class="post-avatar">
+                <div>
+                    <div class="tags">
+                        <span class="tag">prawo budowlane</span><span class="tag">nieruchomości</span><span class="tag">własność lokalu</span><span class="tag">wspólnota mieszkaniowa</span>
+                    </div>
+                    <h3 class="post-title"><a href="https://bulgarianest.net/posts/kupuje-lokal-na-etapie-budowy-co-dokladnie-oznacza-odrebna-wlasnosc.html">Kupuję lokal na etapie budowy - co dokładnie oznacza 'odrębna własność'?</a></h3>
+                </div>
+            </div>
+            
+            <p class="post-desc">Planuję zakup mieszkania w nowym osiedlu i namówili mnie na inwestycję, która ma gwarantować odrębną własność lokalu. Chciałbym się upewnić, czy rozumiecie, o co chodzi prawnie. Czy to oznacza, że mam pełne prawo do tego konkretnego metrażu, czy tylko prawo do użytkowania? Jestem trochę zdezorientowany terminologią i chciałbym, żeby ktoś z doświadczeniem w prawie budowlanym wyjaśnił, jakie są moje prawa i obowiązki w kontekście wspólnoty mieszkaniowej. Czy to faktycznie chroni mnie przed problemami z częściami wspólnymi?</p>
+            
+            <div class="post-divider"></div>
+            
+            <div class="post-meta">
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Wyrocznia_PL</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 04.02.2025 17:07</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 14 odpowiedzi</span>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <div class="post-item-top">
+                <img src="https://bulgarianest.net/ava/221836 (29).png" alt="Avatar" class="post-avatar">
+                <div>
+                    <div class="tags">
+                        <span class="tag">ubezpieczenie nieruchomości</span><span class="tag">porównanie polis</span><span class="tag">ubezpieczenie mieszkania</span><span class="tag">warunki ubezpieczenia</span>
+                    </div>
+                    <h3 class="post-title"><a href="https://bulgarianest.net/posts/pomocy-jak-wybrac-najlepsze-ubezpieczenie-nieruchomosci-czy-chodzi-tylko-o-cene.html">Pomocy! Jak wybrać najlepsze ubezpieczenie nieruchomości - czy chodzi tylko o cenę?</a></h3>
+                </div>
+            </div>
+            
+            <p class="post-desc">Planuję ubezpieczyć mieszkanie i jestem totalnie zagubiony w ofercie rynkowej. Każdy towarzystwo ma inne warunki, a ja nie wiem, na co zwracać największą uwagę. Czy bardziej opłaca się wybrać firmę z najniższą składką, czy może lepiej postawić na szeroki zakres ochrony, nawet jeśli będzie to droższe? Chciałbym poznać Wasze doświadczenia - czy macie jakieś sprawdzone sposoby na porównanie polis i uniknięcie pułapek? Bardzo zależy mi na tym, żeby było to maksymalnie bezpieczne i kompleksowe.</p>
+            
+            <div class="post-divider"></div>
+            
+            <div class="post-meta">
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> OkoProroka</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 04.02.2025 10:09</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 13 odpowiedzi</span>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <div class="post-item-top">
+                <img src="https://bulgarianest.net/ava/221836 (7).png" alt="Avatar" class="post-avatar">
+                <div>
+                    <div class="tags">
+                        <span class="tag">sprzedaż nieruchomości</span><span class="tag">opłaty notarialne</span><span class="tag">podatki</span><span class="tag">transakcja mieszkaniowa</span>
+                    </div>
+                    <h3 class="post-title"><a href="https://bulgarianest.net/posts/kupie-mieszkanie-ale-jak-dokladnie-wyglada-lista-oplat-notarialnych-i-podatkowych-dla-mnie-jako-sprzedajacego.html">Kupię mieszkanie, ale jak dokładnie wygląda lista opłat notarialnych i podatkowych dla mnie jako sprzedającego?</a></h3>
+                </div>
+            </div>
+            
+            <p class="post-desc">Planuję sprzedaż mojego mieszkania i jestem kompletnie zagubiony w kwestii kosztów. Chciałbym uzyskać jak najbardziej szczegółową informację, na co dokładnie muszę się przygotować finansowo. Czy istnieje jakiś wzór lub pełna lista opłat notarialnych i skarbowych, które muszę pokryć jako sprzedający? Szczególnie nurtuje mnie kwestia podatku PCC oraz opłat notarialnych - czy to wszystko jest stałe, czy zależy od konkretnej transakcji? Będę wdzięczny za wszelkie porady od osób, które przeszły przez ten proces niedawno.</p>
+            
+            <div class="post-divider"></div>
+            
+            <div class="post-meta">
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> WielkiMagnez</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 03.02.2025 02:19</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 13 odpowiedzi</span>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <div class="post-item-top">
+                <img src="https://bulgarianest.net/ava/221836 (33).png" alt="Avatar" class="post-avatar">
+                <div>
+                    <div class="tags">
+                        <span class="tag">nieruchomości</span><span class="tag">prawo budowlane</span><span class="tag">inwestycje</span><span class="tag">klasyfikacja</span>
+                    </div>
+                    <h3 class="post-title"><a href="https://bulgarianest.net/posts/pomocy-jak-poprawnie-zrozumiec-klasyfikacje-nieruchomosci-przed-zakupem.html">Pomocy! Jak poprawnie zrozumieć klasyfikację nieruchomości przed zakupem?</a></h3>
+                </div>
+            </div>
+            
+            <p class="post-desc">Planuję zakup nieruchomości i natknąłem się na mnóstwo terminologii dotyczącej ich klasyfikacji. Czy chodzi tylko o podział na mieszkalne i komercyjne, czy są inne, bardziej skomplikowane kategorie, o których nie wiem? Chciałbym zrozumieć, jakie są główne różnice prawne między np. gruntem rolnym a gruntem budowlanym, bo to może mieć ogromny wpływ na moją inwestycję. Czy ktoś, kto się tym zna, mógłby mi wyjaśnić, na co powinienem zwrócić szczególną uwagę, analizując te klasyfikacje? Będę bardzo wdzięczny za wszelkie wskazówki.</p>
+            
+            <div class="post-divider"></div>
+            
+            <div class="post-meta">
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> ZimowyZolnierz</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 01.02.2025 17:09</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 19 odpowiedzi</span>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <div class="post-item-top">
+                <img src="https://bulgarianest.net/ava/221836 (48).png" alt="Avatar" class="post-avatar">
+                <div>
+                    <div class="tags">
+                        <span class="tag">majątek wspólny</span><span class="tag">prawo rodzinne</span><span class="tag">dom</span><span class="tag">ślub</span><span class="tag">umowa majątkowa</span>
+                    </div>
+                    <h3 class="post-title"><a href="https://bulgarianest.net/posts/kupilismy-dom-przed-slubem-czy-prawnie-jest-to-nasz-majatek-osobisty-czy-wspolny.html">Kupiliśmy dom przed ślubem - czy prawnie jest to nasz majątek osobisty, czy wspólny?</a></h3>
+                </div>
+            </div>
+            
+            <p class="post-desc">Planujemy ślub za kilka miesięcy i chciałbym się upewnić co do kwestii finansowych. Mój zaręczynowy dom kupiliśmy na pieniądze, które zarobiłem jeszcze przed załatwieniem formalności małżeńskich. Chciałbym wiedzieć, czy fakt, że zakup nastąpił przed ślubem, automatycznie chroni ten majątek przed podziałem w razie rozwodu. Czy musimy koniecznie zawrzeć jakąś umowę majątkową, żeby było to prawnie pewne? Bardzo proszę o jakieś porady, najlepiej od osób, które przechodziły przez podobne sytuacje.</p>
+            
+            <div class="post-divider"></div>
+            
+            <div class="post-meta">
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Neo_Programista</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 31.01.2025 18:06</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 18 odpowiedzi</span>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <div class="post-item-top">
+                <img src="https://bulgarianest.net/ava/221836 (30).png" alt="Avatar" class="post-avatar">
+                <div>
+                    <div class="tags">
+                        <span class="tag">komornik</span><span class="tag">licytacje</span><span class="tag">prawo</span><span class="tag">nieruchomości</span><span class="tag">ograniczenia</span>
+                    </div>
+                    <h3 class="post-title"><a href="https://bulgarianest.net/posts/czy-istnieje-ustawowy-limit-licytacji-komorniczych-na-jedna-nieruchomosc-pomocy.html">Czy istnieje ustawowy limit licytacji komorniczych na jedną nieruchomość? Pomocy!</a></h3>
+                </div>
+            </div>
+            
+            <p class="post-desc">Witam wszystkich. Trafiłem na bardzo wątpliwą informację dotyczącą maksymalnej liczby licytacji, jaką można zorganizować dla jednej nieruchomości komorniczej. Chciałbym się upewnić, czy faktycznie istnieje jakiś ustawowy limit prób sprzedaży. Czy to jest regulacja ogólnoprawna, czy może zależy to od konkretnego komornika lub sądu? Bardzo mnie to nurtuje, bo zanim podejmę jakiekolwiek kroki, muszę mieć pewność co do obowiązujących przepisów. Czy ktoś z Was ma w tej sprawie doświadczenie?</p>
+            
+            <div class="post-divider"></div>
+            
+            <div class="post-meta">
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Widmo_Wroc</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 31.01.2025 10:53</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 14 odpowiedzi</span>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <div class="post-item-top">
+                <img src="https://bulgarianest.net/ava/221836 (14).png" alt="Avatar" class="post-avatar">
+                <div>
+                    <div class="tags">
+                        <span class="tag">syndyk</span><span class="tag">wycena majątku</span><span class="tag">prawo handlowe</span><span class="tag">sprzedaż majątku</span><span class="tag">uprawnienia syndyka</span>
+                    </div>
+                    <h3 class="post-title"><a href="https://bulgarianest.net/posts/czy-syndyk-ma-prawo-sam-ustalac-cene-sprzedazy-majatku-gdzie-jest-granica-jego-uprawnien.html">Czy syndyk ma prawo sam ustalać cenę sprzedaży majątku? Gdzie jest granica jego uprawnień?</a></h3>
+                </div>
+            </div>
+            
+            <p class="post-desc">Zostałem klientem syndyka i mam poważne wątpliwości co do procesu wyceny i ustalania ceny sprzedaży majątku. Czy syndyk, działając w imieniu wierzycieli, ma pełne prawo do jednostronnego ustalenia ceny wywoławczej? Chciałbym wiedzieć, jakie są prawne podstawy dla takiej wyceny i czy powinien być obowiązkowo konsultowany z niezależnym rzeczoznawcą. Czy istnieją procedury, które pozwalają nam, jako zainteresowanym, zakwestionować tę cenę i wymusić bardziej rzetelną wycenę?</p>
+            
+            <div class="post-divider"></div>
+            
+            <div class="post-meta">
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> KrwawyBaron</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 30.01.2025 20:08</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 13 odpowiedzi</span>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <div class="post-item-top">
+                <img src="https://bulgarianest.net/ava/221836 (13).png" alt="Avatar" class="post-avatar">
+                <div>
+                    <div class="tags">
+                        <span class="tag">księga wieczysta</span><span class="tag">prawo nieruchomości</span><span class="tag">zakup mieszkania</span><span class="tag">transakcja prawna</span>
+                    </div>
+                    <h3 class="post-title"><a href="https://bulgarianest.net/posts/kupilem-mieszkanie-ale-nie-ma-ksiegi-wieczystej-co-teraz-robic-z-transakcja.html">Kupiłem mieszkanie, ale nie ma księgi wieczystej - co teraz robić z transakcją?</a></h3>
+                </div>
+            </div>
+            
+            <p class="post-desc">Jestem w bardzo trudnej sytuacji. Zakupiłem ostatnio mieszkanie i dostałem umowę, ale okazało się, że dla tej nieruchomości nie ma wydanej księgi wieczystej. Sprzedający tłumaczy się, że to 'tylko chwilowy problem' i że wszystko jest w porządku. Czy mogę na tym polegać? Jakie mam prawa jako kupujący i jakie kroki prawne powinienem podjąć, zanim sfinalizuję płatność? Czy brak KW unieważnia transakcję?</p>
+            
+            <div class="post-divider"></div>
+            
+            <div class="post-meta">
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Vesemir_PL</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 28.01.2025 06:19</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 10 odpowiedzi</span>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <div class="post-item-top">
+                <img src="https://bulgarianest.net/ava/23724.jpg" alt="Avatar" class="post-avatar">
+                <div>
+                    <div class="tags">
+                        <span class="tag">krzyżówka</span><span class="tag">hasło</span><span class="tag">słownictwo</span><span class="tag">dom</span><span class="tag">mieszkanie</span>
+                    </div>
+                    <h3 class="post-title"><a href="https://bulgarianest.net/posts/pomocy-utknalem-w-krzyzowce-haslo-na-mieszkanie-dom.html">Pomocy! Utknąłem w krzyżówce - hasło na mieszkanie/dom?</a></h3>
+                </div>
+            </div>
+            
+            <p class="post-desc">Witam wszystkich miłośników krzyżówek. Mam problem z jednym hasłem i mam nadzieję, że ktoś mi pomoże. Szukam definicji na 'czyjeś mieszkanie' albo 'mieszkanie'. Jest to hasło z sekcji ogólnej, a pola do wypełnienia mają 7 liter. Czy może to być np. 'apartament' albo coś bardziej potocznego? Sprawdziłem już kilka synonimów, ale nic nie pasuje do schematu liter. Czy ktoś wie, jakie jest najbardziej prawdopodobne hasło w kontekście krzyżówek?</p>
+            
+            <div class="post-divider"></div>
+            
+            <div class="post-meta">
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Krypton_PL</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 28.01.2025 05:08</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 17 odpowiedzi</span>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <div class="post-item-top">
+                <img src="https://bulgarianest.net/ava/3955.jpg" alt="Avatar" class="post-avatar">
+                <div>
+                    <div class="tags">
+                        <span class="tag">działka budowlana</span><span class="tag">prawo budowlane</span><span class="tag">przeznaczenie gruntu</span><span class="tag">zakup ziemi</span>
+                    </div>
+                    <h3 class="post-title"><a href="https://bulgarianest.net/posts/pytanie-prawne-czy-posiadanie-gruntu-automatycznie-oznacza-ze-mozna-na-nim-budowac.html">Pytanie prawne: Czy posiadanie gruntu automatycznie oznacza, że można na nim budować?</a></h3>
+                </div>
+            </div>
+            
+            <p class="post-desc">Zastanawiam się nad zakupem działki i natknąłem się na ten problem. Czy wystarczy, że teren jest zarejestrowany jako 'grunt', aby móc na nim postawić dom? Czy każdy grunt, niezależnie od jego przeznaczenia, można po prostu przekształcić w działkę budowlaną? Chciałbym wiedzieć, jakie są kluczowe różnice między gruntem rolnym, leśnym a przeznaczonym pod zabudowę. Czy trzeba przechodzić przez skomplikowany proces zmiany przeznaczenia gruntu i czy to jest w ogóle możliwe?</p>
+            
+            <div class="post-divider"></div>
+            
+            <div class="post-meta">
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> ZimowyZolnierz</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 28.01.2025 00:50</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 2 odpowiedzi</span>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <div class="post-item-top">
+                <img src="https://bulgarianest.net/ava/24443.jpg" alt="Avatar" class="post-avatar">
+                <div>
+                    <div class="tags">
+                        <span class="tag">kredyt hipoteczny</span><span class="tag">wkład własny</span><span class="tag">nieruchomość</span><span class="tag">finansowanie</span><span class="tag">bankowość</span>
+                    </div>
+                    <h3 class="post-title"><a href="https://bulgarianest.net/posts/czy-moge-uzyc-mieszkania-jako-wkladu-wlasnego-na-kredyt-jakie-sa-warunki.html">Czy mogę użyć mieszkania jako wkładu własnego na kredyt? Jakie są warunki?</a></h3>
+                </div>
+            </div>
+            
+            <p class="post-desc">Planuję zakup większej nieruchomości i chciałbym zminimalizować gotówkowy wkład własny. Rozważałem opcję użycia mojego obecnego mieszkania, które chciałbym sprzedać, ale czy banki akceptują taką formę zabezpieczenia? Czy wystarczy po prostu wycena nieruchomości, czy muszę przejść przez jakieś formalności, np. ustanowienie hipoteki na rzecz banku? Chciałbym wiedzieć, jakie są realne możliwości i jakie dokumenty muszę przygotować, żeby to wszystko się udało. Czy ktoś miał z tym już styczność?</p>
+            
+            <div class="post-divider"></div>
+            
+            <div class="post-meta">
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Plotka_PL</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 27.01.2025 17:13</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 13 odpowiedzi</span>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <div class="post-item-top">
+                <img src="https://bulgarianest.net/ava/27513.jpg" alt="Avatar" class="post-avatar">
+                <div>
+                    <div class="tags">
+                        <span class="tag">prawo mieszkaniowe</span><span class="tag">wyodrębnienie lokalu</span><span class="tag">księga wieczysta</span><span class="tag">zakup mieszkania</span><span class="tag">deweloperka</span>
+                    </div>
+                    <h3 class="post-title"><a href="https://bulgarianest.net/posts/pomocy-czy-warunki-prawne-wyodrebnienia-lokalu-sa-spelnione-dokumentacja-dewelopera.html">Pomocy! Czy warunki prawne wyodrębnienia lokalu są spełnione? Dokumentacja dewelopera.</a></h3>
+                </div>
+            </div>
+            
+            <p class="post-desc">Planuję zakup mieszkania w bloku, który ma zostać wyodrębniony na wiele niezależnych lokali. Mam wątpliwości co do pełnej dokumentacji prawnej. Czy wystarczy mi tylko umowa przedwstępna, czy muszę sprawdzić wszystkie aspekty prawne wyodrębnienia? Szczególnie martwi mnie, czy proces ten został prawidłowo zarejestrowany w księdze wieczystej. Jakie kroki powinienem podjąć, aby mieć stuprocentową pewność, że kupuję prawnie czysty lokal? Byłbym bardzo wdzięczny za porady prawników lub osób, które przechodziły przez podobną procedurę.</p>
+            
+            <div class="post-divider"></div>
+            
+            <div class="post-meta">
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Mlot_Thora_PL</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 27.01.2025 10:27</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 20 odpowiedzi</span>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <div class="post-item-top">
+                <img src="https://bulgarianest.net/ava/31217.jpg" alt="Avatar" class="post-avatar">
+                <div>
+                    <div class="tags">
+                        <span class="tag">nieruchomości</span><span class="tag">identyfikacja</span><span class="tag">prawo budowlane</span><span class="tag">zakup działki</span>
+                    </div>
+                    <h3 class="post-title"><a href="https://bulgarianest.net/posts/jak-poprawnie-ustalic-rodzaj-i-identyfikator-nieruchomosci-przed-zakupem-pomocy.html">Jak poprawnie ustalić rodzaj i identyfikator nieruchomości przed zakupem? Pomocy!</a></h3>
+                </div>
+            </div>
+            
+            <p class="post-desc">Planuję zakup kilku działek i mam poważne wątpliwości co do ich formalnej identyfikacji. Sprzedający podaje różne numery ewidencyjne, a ja nie jestem pewien, czy wystarczy mi tylko akt własności, czy muszę sprawdzić coś więcej. Czy istnieje jakiś standardowy sposób, żeby na podstawie dokumentów jednoznacznie określić, czy mówimy o gruntach rolnych, czy o działkach budowlanych, i jaki jest najlepszy sposób na weryfikację tego u lokalnych urzędów? Byłbym wdzięczny za wszelkie porady od osób, które przechodziły przez ten proces.</p>
+            
+            <div class="post-divider"></div>
+            
+            <div class="post-meta">
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> MrocznaPani</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 27.01.2025 08:08</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 19 odpowiedzi</span>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <div class="post-item-top">
+                <img src="https://bulgarianest.net/ava/221836 (23).png" alt="Avatar" class="post-avatar">
+                <div>
+                    <div class="tags">
+                        <span class="tag">księga wieczysta</span><span class="tag">zakup nieruchomości</span><span class="tag">prawo mieszkaniowe</span><span class="tag">weryfikacja praw</span><span class="tag">transakcja</span>
+                    </div>
+                    <h3 class="post-title"><a href="https://bulgarianest.net/posts/jak-najlepiej-i-najszybciej-sprawdzic-ksiege-wieczysta-przed-zakupem-potrzebuje-porady.html">Jak najlepiej i najszybciej sprawdzić księgę wieczystą przed zakupem? Potrzebuję porady!</a></h3>
+                </div>
+            </div>
+            
+            <p class="post-desc">Planuję kupić mieszkanie i jestem trochę zagubiony w procedurach. Chciałbym mieć stuprocentową pewność co do stanu prawnego nieruchomości. Czy wystarczy mi zaświadczenie z sądu, czy muszę zawsze robić pełne wydruki z portalu? Martwi mnie też, czy sprawdzanie KW to jedyny sposób, żeby wykluczyć roszczenia osób trzecich. Czy polecacie jakieś sprawdzone kancelarie, które zajmują się tym na co dzień, czy lepiej zrobić to samemu, żeby zaoszczędzić pieniądze?</p>
+            
+            <div class="post-divider"></div>
+            
+            <div class="post-meta">
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Vesemir_PL</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 27.01.2025 07:52</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 13 odpowiedzi</span>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <div class="post-item-top">
+                <img src="https://bulgarianest.net/ava/221836 (19).png" alt="Avatar" class="post-avatar">
+                <div>
+                    <div class="tags">
+                        <span class="tag">mieszkania</span><span class="tag">ceny</span><span class="tag">rynek</span><span class="tag">kredyty</span><span class="tag">nieruchomości</span>
+                    </div>
+                    <h3 class="post-title"><a href="https://bulgarianest.net/posts/jak-zrozumiec-co-tak-naprawde-napedza-ceny-mieszkan-czy-to-tylko-spekulacja.html">Jak zrozumieć, co tak naprawdę napędza ceny mieszkań? Czy to tylko spekulacja?</a></h3>
+                </div>
+            </div>
+            
+            <p class="post-desc">Od kilku miesięcy obserwuję, jak bardzo wzrosły ceny na rynku pierwotnym i wtórnym. Czy to tylko naturalne zjawisko popytowo-podażowe, czy raczej mamy do czynienia z czymś głębszym, np. nadmierną spekulacją finansową? Czy naprawdę brakuje materiałów budowlanych, czy może problemem jest dostępność kredytów i polityka banków? Czy ktoś z Was, kto się tym zna, potrafi rozłożyć ten problem na czynniki pierwsze i wskazać główne czynniki wzrostu cen? Chętnie poznam różne perspektywy.</p>
+            
+            <div class="post-divider"></div>
+            
+            <div class="post-meta">
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Adam_X</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 26.01.2025 16:26</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 18 odpowiedzi</span>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <div class="post-item-top">
+                <img src="https://bulgarianest.net/ava/221836 (43).png" alt="Avatar" class="post-avatar">
+                <div>
+                    <div class="tags">
+                        <span class="tag">hipoteka</span><span class="tag">nieruchomości</span><span class="tag">przeniesienie</span><span class="tag">prawo</span><span class="tag">bankowość</span>
+                    </div>
+                    <h3 class="post-title"><a href="https://bulgarianest.net/posts/jak-dlugo-trwa-przeniesienie-hipoteki-na-inna-nieruchomosc-czy-to-musi-byc-w-ciagu-tygodnia.html">Jak długo trwa przeniesienie hipoteki na inną nieruchomość? Czy to musi być w ciągu tygodnia?</a></h3>
+                </div>
+            </div>
+            
+            <p class="post-desc">Planuję kupić nowy dom i muszę przenieść hipotekę z obecnej działki. Zanim jednak pójdę do banku, chciałem zorientować się, jaki jest realistyczny czas trwania całej procedury. Czy to jest proces, który zajmuje kilka dni, czy raczej wymaga kilku tygodni? Czy to zależy od banku, czy od samego aktu notarialnego? Byłbym bardzo wdzięczny za wszelkie doświadczenia innych użytkowników, którzy przeszli przez ten proces. Jakie są Wasze rady, żeby wszystko przebiegło sprawnie?</p>
+            
+            <div class="post-divider"></div>
+            
+            <div class="post-meta">
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Kamil_Dev</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 26.01.2025 15:10</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 12 odpowiedzi</span>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <div class="post-item-top">
+                <img src="https://bulgarianest.net/ava/20664.jpg" alt="Avatar" class="post-avatar">
+                <div>
+                    <div class="tags">
+                        <span class="tag">prawo budowlane</span><span class="tag">nieruchomości</span><span class="tag">garaż</span><span class="tag">księga wieczysta</span><span class="tag">własność</span>
+                    </div>
+                    <h3 class="post-title"><a href="https://bulgarianest.net/posts/pytanie-prawne-czy-wolnostojacy-garaz-jest-traktowany-jako-niezalezna-nieruchomosc.html">Pytanie prawne: Czy wolnostojący garaż jest traktowany jako niezależna nieruchomość?</a></h3>
+                </div>
+            </div>
+            
+            <p class="post-desc">Planuję sprzedać dom, ale do pakietu dołączony jest też wolnostojący garaż. Zastanawiam się, czy z punktu widzenia prawa budowlanego i księgi wieczystej, garaż jest traktowany jako odrębna, samodzielna nieruchomość. Czy to ma znaczenie przy wycenie i czy muszę założyć osobny akt notarialny? Chciałbym wiedzieć, jakie są formalne procedury i jakie dokumenty są wymagane, aby udowodnić jego pełną niezależność prawną od głównego budynku. Czy ktoś miał z tym problem i może podzielić się doświadczeniem?</p>
+            
+            <div class="post-divider"></div>
+            
+            <div class="post-meta">
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Judy_Cyber_PL</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 26.01.2025 11:14</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 14 odpowiedzi</span>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <div class="post-item-top">
+                <img src="https://bulgarianest.net/ava/221836 (18).png" alt="Avatar" class="post-avatar">
+                <div>
+                    <div class="tags">
+                        <span class="tag">wycena nieruchomości</span><span class="tag">architektura</span><span class="tag">budownictwo</span><span class="tag">stan techniczny</span><span class="tag">zakup mieszkania</span>
+                    </div>
+                    <h3 class="post-title"><a href="https://bulgarianest.net/posts/jakie-specyficzne-cechy-budynkowe-najbardziej-wplywaja-na-wycene-nieruchomosci.html">Jakie specyficzne cechy budynkowe najbardziej wpływają na wycenę nieruchomości?</a></h3>
+                </div>
+            </div>
+            
+            <p class="post-desc">Planuję zakup starszego budynku i chciałbym lepiej zrozumieć, na co zwracają uwagę profesjonalni rzeczoznawcy. Czy chodzi tylko o stan techniczny, czy też bardziej o elementy architektoniczne, np. układ pomieszczeń czy materiały wykończeniowe? Interesuje mnie, które 'specyficzne cechy' mają największą wagę przy wycenie, poza oczywistymi aspektami lokalizacji. Czy np. wysoki strop czy oryginalne detale architektoniczne mogą znacząco podnieść wartość, czy to tylko kwestia estetyczna? Będę bardzo wdzięczny za wszelkie porady!</p>
+            
+            <div class="post-divider"></div>
+            
+            <div class="post-meta">
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> LesnyDuch</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 25.01.2025 16:50</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 12 odpowiedzi</span>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <div class="post-item-top">
+                <img src="https://bulgarianest.net/ava/221836 (40).png" alt="Avatar" class="post-avatar">
+                <div>
+                    <div class="tags">
+                        <span class="tag">księga wieczysta</span><span class="tag">nieruchomości</span><span class="tag">zakup mieszkania</span><span class="tag">prawo budowlane</span>
+                    </div>
+                    <h3 class="post-title"><a href="https://bulgarianest.net/posts/jak-najlepiej-i-najtaniej-sprawdzic-historie-nieruchomosci-po-numerze-ksiegi-wieczystej.html">Jak najlepiej i najtaniej sprawdzić historię nieruchomości po numerze księgi wieczystej?</a></h3>
+                </div>
+            </div>
+            
+            <p class="post-desc">Planuję kupić mieszkanie i bardzo się martwię o procedurę weryfikacji. Chciałbym sprawdzić historię domu, ale nie jestem pewien, czy wystarczy mi tylko numer księgi wieczystej, czy muszę podać też dokładny adres i numer działki. Czy jest jakiś internetowy serwis, który to robi szybciej i czy jestem w stanie wyciągnąć z niego wszystkie istotne informacje? Bardzo nie chcę popełnić błędu i przeoczyć jakichś wpisów, zanim podpiszę umowę kupna-sprzedaży.</p>
+            
+            <div class="post-divider"></div>
+            
+            <div class="post-meta">
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> KrwawyBaron</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 25.01.2025 02:15</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 18 odpowiedzi</span>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <div class="post-item-top">
+                <img src="https://bulgarianest.net/ava/221836 (36).png" alt="Avatar" class="post-avatar">
+                <div>
+                    <div class="tags">
+                        <span class="tag">nieruchomości</span><span class="tag">ceny mieszkań</span><span class="tag">rynek budowlany</span><span class="tag">kredyty hipoteczne</span>
+                    </div>
+                    <h3 class="post-title"><a href="https://bulgarianest.net/posts/jakie-czynniki-najbardziej-napedzaja-ceny-mieszkan-potrzebuje-obiektywnej-analizy.html">Jakie czynniki najbardziej napędzają ceny mieszkań? Potrzebuję obiektywnej analizy!</a></h3>
+                </div>
+            </div>
+            
+            <p class="post-desc">Ostatnio obserwuję, że ceny na rynku wtórnym i pierwotnym rosną bardzo dynamicznie, a ja mam wrażenie, że żaden ekspert nie potrafi wskazać jednego, głównego powodu. Czy to tylko stopy procentowe, czy może problem z podażą deweloperską? Chciałbym usłyszeć od Was, jak profesjonaliści widzą ten obraz. Czy to bardziej globalne trendy ekonomiczne, czy raczej lokalne czynniki, które powinniśmy brać pod uwagę przy zakupie? Każda opinia o konkretnym czynniku będzie dla mnie bardzo cenna.</p>
+            
+            <div class="post-divider"></div>
+            
+            <div class="post-meta">
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> BialyWilk</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 24.01.2025 14:52</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 13 odpowiedzi</span>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <div class="post-item-top">
+                <img src="https://bulgarianest.net/ava/221836 (11).png" alt="Avatar" class="post-avatar">
+                <div>
+                    <div class="tags">
+                        <span class="tag">prawo nieruchomości</span><span class="tag">nieruchomość władnąca</span><span class="tag">zakup działki</span><span class="tag">prawo budowlane</span>
+                    </div>
+                    <h3 class="post-title"><a href="https://bulgarianest.net/posts/co-dokladnie-oznacza-nieruchomosc-wladnaca-pomocy-bo-prawnik-mnie-zdezorientowal.html">Co dokładnie oznacza 'nieruchomość władnąca'? Pomocy, bo prawnik mnie zdezorientował.</a></h3>
+                </div>
+            </div>
+            
+            <p class="post-desc">Planuję kupić działkę i trafiłem na dokument, gdzie pojawia się termin 'nieruchomość władnąca'. Po pierwsze, czy ktoś może mi to prosto wyjaśnić? Czy to jest coś, co wpływa na moje prawa do tej ziemi, czy może to tylko formalny żargon prawniczy? Bardzo się gubię w tych przepisach i chciałbym zrozumieć, czy muszę się tym martwić, zanim podpiszę jakąkolwiek umowę. Czy jest jakiś prosty przykład, żeby to zobrazować?</p>
+            
+            <div class="post-divider"></div>
+            
+            <div class="post-meta">
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Haker_WWA</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 23.01.2025 20:32</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 17 odpowiedzi</span>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <div class="post-item-top">
+                <img src="https://bulgarianest.net/ava/221836 (37).png" alt="Avatar" class="post-avatar">
+                <div>
+                    <div class="tags">
+                        <span class="tag">sprzedaż nieruchomości</span><span class="tag">staging</span><span class="tag">porady dla sprzedających</span><span class="tag">wycena mieszkania</span>
+                    </div>
+                    <h3 class="post-title"><a href="https://bulgarianest.net/posts/jak-maksymalnie-przygotowac-mieszkanie-pod-sprzedaz-zeby-bylo-szybciej-i-drozej.html">Jak maksymalnie przygotować mieszkanie pod sprzedaż, żeby było szybciej i drożej?</a></h3>
+                </div>
+            </div>
+            
+            <p class="post-desc">Planuję sprzedaż mojego mieszkania i chciałbym się upewnić, że robię wszystko, co należy. Chciałbym wiedzieć, jakie są najlepsze metody „stagingu” - czy wystarczy profesjonalne sprzątanie, czy trzeba bardziej się postarać? Czy warto zainwestować w malowanie wszystkich ścian na neutralny kolor, czy lepiej zostawić obecne wykończenie? Jakie są Wasze sprawdzone triki, żeby kupujący od razu poczuli się jak w domu, a nie jak w pustym lokalu? Jestem bardzo zainteresowany Waszymi doświadczeniami!</p>
+            
+            <div class="post-divider"></div>
+            
+            <div class="post-meta">
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Bane_PL</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 23.01.2025 14:02</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 17 odpowiedzi</span>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <div class="post-item-top">
+                <img src="https://bulgarianest.net/ava/27763.jpg" alt="Avatar" class="post-avatar">
+                <div>
+                    <div class="tags">
+                        <span class="tag">podatek</span><span class="tag">nieruchomość</span><span class="tag">prawo</span><span class="tag">podatki</span><span class="tag">budownictwo</span>
+                    </div>
+                    <h3 class="post-title"><a href="https://bulgarianest.net/posts/jak-dokladnie-oblicza-sie-podatek-od-nieruchomosci-potrzebuje-wyjasnienia.html">Jak dokładnie oblicza się podatek od nieruchomości? Potrzebuję wyjaśnienia!</a></h3>
+                </div>
+            </div>
+            
+            <p class="post-desc">Witam wszystkich ekspertów. Stoję przed problemem obliczenia podatku od nieruchomości i czuję się nieco zagubiony w przepisach. Chciałbym zrozumieć, jakie czynniki mają decydujący wpływ na ostateczną kwotę. Czy zależy to wyłącznie od powierzchni i przeznaczenia obiektu, czy też biorą pod uwagę jakieś inne zmienne? Czy gminy mają dużą swobodę w ustalaniu stawek, czy wszystko jest regulowane centralnie? Byłoby bardzo pomocne, gdyby ktoś mógł mi to w uproszczeniu wyjaśnić.</p>
+            
+            <div class="post-divider"></div>
+            
+            <div class="post-meta">
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> CyfrowyGnom</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 23.01.2025 12:55</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 18 odpowiedzi</span>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <div class="post-item-top">
+                <img src="https://bulgarianest.net/ava/37231.jpg" alt="Avatar" class="post-avatar">
+                <div>
+                    <div class="tags">
+                        <span class="tag">nieruchomości</span><span class="tag">zakup mieszkania</span><span class="tag">biuro nieruchomości</span><span class="tag">opinie</span>
+                    </div>
+                    <h3 class="post-title"><a href="https://bulgarianest.net/posts/szukam-opinii-o-biurze-nieruchomosci-czyzowicz-czy-warto-zaufac.html">Szukam opinii o biurze Nieruchomości Czyżowicz - czy warto zaufać?</a></h3>
+                </div>
+            </div>
+            
+            <p class="post-desc">Planuję zakup mieszkania w okolicy i natknąłem się na wiele poleceń dotyczących biura Nieruchomości Czyżowicz. Zanim jednak podejmę decyzję o kontakcie, chciałbym zebrać Wasze doświadczenia. Czy ktoś z Was pracował z nimi lub kupował przez nich nieruchomość? Szczególnie interesuje mnie, jak oceniasz ich profesjonalizm i czy faktycznie mają aktualną, rzetelną bazę ofert. Czy polecacie ich usługi czy lepiej poszukać gdzie indziej?</p>
+            
+            <div class="post-divider"></div>
+            
+            <div class="post-meta">
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Optimus_PL</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 23.01.2025 04:16</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 20 odpowiedzi</span>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <div class="post-item-top">
+                <img src="https://bulgarianest.net/ava/221836 (25).png" alt="Avatar" class="post-avatar">
+                <div>
+                    <div class="tags">
+                        <span class="tag">sprzedaż domu</span><span class="tag">nieruchomości</span><span class="tag">porada maklerska</span><span class="tag">szybka sprzedaż</span><span class="tag">rynek nieruchomości</span>
+                    </div>
+                    <h3 class="post-title"><a href="https://bulgarianest.net/posts/jak-naprawde-najszybciej-sprzedac-dom-i-nie-stracic-na-transakcji-potrzebuje-porad.html">Jak naprawdę najszybciej sprzedać dom i nie stracić na transakcji? Potrzebuję porad!</a></h3>
+                </div>
+            </div>
+            
+            <p class="post-desc">Planuję sprzedaż naszego mieszkania w ciągu najbliższych trzech miesięcy i jestem trochę zagubiony w procesie. Czy lepiej powierzyć to profesjonalnemu agentowi, czy może spróbować sprzedać to sami, ale z pomocą znajomych? Zastanawiam się głównie nad optymalnym czasem na wystawienie oferty i jaką cenę ustawić, żeby przyciągnąć kupujących, ale jednocześnie nie stracić na negocjacjach. Czy ktoś z Was miał podobne doświadczenia i może podzielić się sprawdzonymi taktykami? Bardzo zależy mi na płynności procesu.</p>
+            
+            <div class="post-divider"></div>
+            
+            <div class="post-meta">
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> NeonowyRycerz</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 22.01.2025 14:10</span>
+                <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 18 odpowiedzi</span>
+            </div>
+        </div>
+        
+    </div>
+
+    
+    <div class="pagination">
+        
+        
+        <a href="https://bulgarianest.net/" class="page-link ">1</a>
+        
+        
+        <a href="https://bulgarianest.net/page_2.html" class="page-link active">2</a>
+        
+        
+        <a href="https://bulgarianest.net/page_3.html" class="page-link ">3</a>
+        
+        
+        <a href="https://bulgarianest.net/page_4.html" class="page-link ">4</a>
+        
+    </div>
+    
+    
+            </main>
+            
+            <aside class="sidebar">
+                <div class="card card-dark">
+                    <h3 class="widget-title">Statystyki forum</h3>
+                    <ul class="stat-list">
+                        <li><span>Tematy:</span> <span>104</span></li>
+                        <li><span>Wiadomości:</span> <span>1412</span></li>
+                        <li><span>Uczestnicy:</span> <span>286</span></li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3 class="widget-title">Losowe tematy</h3>
+                    <ul class="random-links">
+                        
+                        <li><a href="https://bulgarianest.net/posts/pomocy-gdzie-najlepiej-zainwestowac-w-mieszkanie-na-wynajem-w-polsce-analiza-zyskow.html"><svg class="icon" viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg> Pomocy! Gdzie najlepiej zainwestować w mieszkanie na wynajem w Polsce? Analiza zysków?</a></li>
+                        
+                        <li><a href="https://bulgarianest.net/posts/skad-bierze-sie-ten-szalony-wzrost-cen-mieszkan-czy-to-tylko-chwilowy-boom.html"><svg class="icon" viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg> Skąd bierze się ten szalony wzrost cen mieszkań? Czy to tylko chwilowy boom?</a></li>
+                        
+                        <li><a href="https://bulgarianest.net/posts/czy-istnieje-ustawowy-limit-licytacji-komorniczych-na-jedna-nieruchomosc-pomocy.html"><svg class="icon" viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg> Czy istnieje ustawowy limit licytacji komorniczych na jedną nieruchomość? Pomocy!</a></li>
+                        
+                        <li><a href="https://bulgarianest.net/posts/pomocy-jakie-nieruchomosci-najlepiej-chronia-kapital-przed-wysoka-inflacja.html"><svg class="icon" viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg> Pomocy: Jakie nieruchomości najlepiej chronią kapitał przed wysoką inflacją?</a></li>
+                        
+                        <li><a href="https://bulgarianest.net/posts/jak-ustala-sie-minimalna-kwote-na-licytacji-komorniczej-czy-jest-jakis-minimum.html"><svg class="icon" viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg> Jak ustala się minimalną kwotę na licytacji komorniczej? Czy jest jakiś minimum?</a></li>
+                        
+                    </ul>
+                </div>
+            </aside>
+        </div>
+
+        <footer class="site-footer">
+            <div class="footer-container">
+                <div>
+                    <h4 class="footer-title"><svg class="icon" viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H6l-2 2V4h16v12z"/></svg> BulgariaPlot.net</h4>
+                    <p class="footer-text">Naszą misją jest zapewnienie najlepszej przestrzeni do wymiany doświadczeń i wiedzy.<br><br>&copy; 2026 Wszelkie prawa zastrzeżone.</p>
+                </div>
+                <div>
+                    <h4 class="footer-title">Zasady Forum</h4>
+                    <p class="footer-text">Spam, wyzwiska, nieodpowiednie treści oraz trolle są surowo zabronione. Bądźmy dla siebie kulturalni.</p>
+                </div>
+                <div>
+                    <h4 class="footer-title">Polityka</h4>
+                    <p class="footer-text">Wierzymy w przejrzystość. Używamy plików cookie w celu ulepszenia działania strony.<br><a href="#">Polityka prywatności</a></p>
+                </div>
+            </div>
+        </footer>
+    </body>
+    </html>
+    
